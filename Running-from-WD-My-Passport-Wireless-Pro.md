@@ -32,4 +32,4 @@ Or, you can just use the pre-built copy of python-minimal.zip [[from releases of
     * all missing media would be marked as watched
     * partial downloads are resumed
 
-* Run `wd-mypassport-wireless-pro/install.sh` to install Python and Plexiglas onto the drive. This will take some time.
+* Run `wd-mypassport-wireless-pro/install.sh` to install Python and Plexiglas onto the drive. This will take some time. After the installation the app will automatically start.

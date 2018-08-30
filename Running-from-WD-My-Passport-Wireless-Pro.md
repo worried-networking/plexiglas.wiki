@@ -31,5 +31,14 @@ Or, you can just use the pre-built copy of python-minimal.zip [[from releases of
     * the script runs in "loop" mode
     * all missing media would be marked as watched
     * partial downloads are resumed
+    * log saved to `/DataVolume/PlexSync/plexiglas.log`
 
 * Run `wd-mypassport-wireless-pro/install.sh` to install Python and Plexiglas onto the drive. This will take some time. After the installation the app will automatically start.
+
+# Afterlife
+
+If you'd like to improve your battery life, do not forget to disable the script when you don't need to be in-sync (e.g. when you'll be using your drive on a plane):
+
+```
+ssh root@mypassport.local 'systemctl stop plexiglas.service && systemctl disable plexiglas.service'
+```

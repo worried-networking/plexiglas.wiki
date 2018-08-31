@@ -39,7 +39,7 @@ do
 			echo ""
 		else
 			echo ""Downloading from YouTube: $URLS""
-			youtube-dl --recode-video mp4 --merge-output-format mp4 --postprocessor-args '-c:v libx264 -level:v 3.1 -b:v 1000k -minrate 800k -maxrate 1000k -bufsize 1835k -c:a aac -strict -2 -movflags faststart' -i -f bestvideo+bestaudio -o "$dirname/Trailer #%(autonumber)01d: %(title)s-trailer.%(ext)s" $URLS && echo '' && break
+			youtube-dl --recode-video mp4 --merge-output-format mp4 --postprocessor-args '-c:v libx264 -level:v 3.1 -b:v 1000k -minrate 800k -maxrate 1000k -bufsize 1835k -c:a aac -strict -2 -movflags frag_keyframe+empty_moov+default_base_moof+faststart' -i -f bestvideo+bestaudio -o "$dirname/Trailer #%(autonumber)01d %(title)s-trailer.%(ext)s" $URLS && echo '' && break
 		fi
 	done
 done

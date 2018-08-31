@@ -21,7 +21,6 @@ YTB_URL="https://www.youtube.com/watch?v="
 
 find "$BASE" -mindepth 1 -maxdepth 1 -type d -name '*(*)' -exec sh -c '! ls -1 "{}/" | egrep -i -q -- "-trailer\.mp4$"' ';' -print | while read dirname
 do
-	echo $dirname
 	MOVNAME=$(basename "$dirname")
 	MOVNAMEMOD=$((basename "$dirname" | cut -d "(" -f1) | sed -e 's/[[:space:]]*$//' | sed 's/ /%20/g')
 	MOVYEAR=$(basename "$dirname" |  cut -d "(" -f2 | cut -d ")" -f1)

@@ -17,9 +17,7 @@ Or, you can just use the pre-built copy of python-minimal.zip [[from releases of
 
 * Load the device's admin interface at http://192.168.60.1, and go to Wi-Fi, selecting and connecting to a wireless network with Internet in the righthand box (the drive will need to be connected to the Internet in order to download all additional requirements)
 
-* Now, in the same interface, go to Admin -> Access -> SSH, and turn the switch from Off to On, and then confirm the prompts (choosing a password)
-
-* It'll make things easier if you use [`ssh-copy-id`](https://www.ssh.com/ssh/copy-id) to add your SSH key to the device, so you won't need to repeatedly enter your password (i.e. run something like `ssh-copy-id -i ~/.ssh/id_rsa.pub root@192.168.60.1`)
+* Clone the repo to your computer
 
 * Configure required options in files `wd-mypassport-wireless-pro/install.sh` and `wd-mypassport-wireless-pro/plexiglas.service`, the defaults are following:
 
